@@ -18,7 +18,7 @@
 - [ ] make the encounter mechanic ("battles" where you have to successfully talk to people)
 
 ## The Tricky Stuff:
-- [ ] Make the stimulants adjust their modifier based off how close the player is to the center. 
+- [X] Make the stimulants adjust their modifier based off how close the player is to the center. 
     - *Because of how the Modifier currently works, having two dynamic ones next to each other causes problems.*
 - [ ] Add sounds to stimulants that dynamically work based off source. If I can get the modifier to work, sound should work, too.
 - [ ] Add a randomizer for the different tasks in the level
