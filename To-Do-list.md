@@ -18,8 +18,17 @@
 ## The NPCs:
 - [ ] Implement their sprites
 - [ ] Have them walk around
-- [X] make the encounter mechanic ("battles" where you have to successfully talk to people)
-
+- [X] Make the encounter mechanic ("battles" where you have to successfully talk to people)
+  - STORE encounter Sprites:
+    - [ ] Player
+    - [ ] Cashier (Boss: 3 sprites?)
+    - [ ] Marco (Butcher)
+    - [ ] Polo (Alt Butcher)
+    - [ ] Jeremy (Friend #1)
+    - [ ] Marcus (Friend #2)
+    - [ ] Adam (Alt friend)
+    - [ ] Store stocker
+    
 ## The Tricky Stuff:
 - [X] Make the stimulants adjust their modifier based off how close the player is to the center. 
     - *Because of how the Modifier currently works, having two dynamic ones next to each other causes problems.*
