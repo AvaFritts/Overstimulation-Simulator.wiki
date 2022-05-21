@@ -16,7 +16,7 @@
 ## Interact with People
 
 ### Ask Butcher for Meat
-1. The butcher is a thin kid, carefully weighing the ham as you approach. 
+1. "The butcher is a thin kid, carefully weighing the ham as you approach. It would appear as if it was his first day... Except it isn't. Marco has worked here as long as you can remember. And he spends so long on those darn scales it will be 30 minutes before he notices you unless you speak up."
    * Proper response: Happy or Concerned. + 3.5 points
    * Incorrect responses: + 7 points
 2. "The clinging of metal drowns your ears as you walk closer to the cold booth. The butcher slams his knife as hard as he can, Creating a cut so clean you would never tell they were both one piece. He slowly looks up, eyes cold and brow furrowed. “Are you wanting something…” He says in a manner that singles you out."
@@ -35,3 +35,9 @@
 - Random Encounter: Asking the people to move out the way.
 
 ## Boss Fight: The Cashier.
+1. The Cashier waves as you approach their aisle, a small section of droning beeps and conversations. They smile while you put your items on the captivating conveyer belt. 'Hello! Did you find everything you were looking for??' As you look at the list you folded in your bag, you realize: Yeah... you did find everything! Except for that darn block of cheese.
+   * Correct Response: Frustration ("Darn" cheese)
+2. 'Really? Well, I'm sorry. I hope you find it next time.' Their attention slowly returns to the scanner as they bag the slow-moving supply of items. The rest of the time is uneventful, causing your eyes to wander... at least until they ask 'Are you a Stimmart Rewards Member?' ...Since when did they have a rewards program?
+   * Correct Response: Confusion
+3. 'Well, all the information is on our website. Do you want to become a member?' You decline and follow the instructions on the machine as it yells at you to insert and remove your card. As you start to head out, they say one last thing: 'Thank you for shopping at Stimmart! Hope to see you again!'
+   * Correct Response: Happy
