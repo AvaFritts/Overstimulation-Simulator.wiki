@@ -1,5 +1,6 @@
 # Contents
 * [The Stimulation Gauge](#The-Stimulation-Gauge:)
+* [The Art](#Art-and-Sounds:)
 * [The NPCs](#The-NPCs:)
 * [Stuff I'm Struggling With](#The-Tricky-Stuff:)
 
@@ -12,6 +13,40 @@
 - [ ] **BUG: The gauge doesn't reset to the base after talking to an NPC.**
     - Maybe put a bool or something there??
     - Worst case just Remove the stimulation sources from the NPCs entirely.
+
+***
+
+## Art and Sounds:
+Art:
+- [ ] Backgrounds:
+  - [ ] Title Screen
+  - [ ] Settings Screen
+  - [ ] Level Select Screen
+  - [ ] End Screen
+    - [ ] Level Won Screen??
+    - [ ] Level Lost Screen??
+  - [ ] Grocery Store:
+    - [ ] Butcher Aisle
+    - [ ] Aisles
+    - [ ] Entrance
+- [ ] Sprites:
+  - [X] Level select sprites
+  - [ ] Wind-Down buttons
+  - [ ] (Optional): Encounter reaction buttons
+  - [ ] Player sprites
+    - [ ] Walking animation
+    - [ ] an animation for each wind down.
+    - [ ] the meltdown sprite
+  - [ ] Collection task sprites
+
+Sounds:
+- [ ] Music:
+  - [ ] Theme song??
+  - [ ] A different track for each level
+- [ ] Sound effects:
+  - [ ] Conversation sounds of different people.
+
+I need to learn what I want from the remaining levels before I add their assets to the list.
 
 ***
 
