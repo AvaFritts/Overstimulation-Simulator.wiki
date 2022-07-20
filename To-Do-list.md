@@ -10,7 +10,7 @@
 - [X] Set up a pause Boolean so it doesn't fill up during cutscenes
 - [ ] Implement a cooldown feature for the different Wind-Down features
 - [ ] Possibly put new requirements for when certain features can be used.
-- [ ] **BUG: The gauge doesn't reset to the base after talking to an NPC.**
+- [X] **BUG: The gauge doesn't reset to the base after talking to an NPC.**
     - Maybe put a bool or something there??
     - Worst case just Remove the stimulation sources from the NPCs entirely.
 
@@ -21,14 +21,14 @@ Art:
 - [ ] Backgrounds:
   - [ ] Title Screen
   - [ ] Settings Screen
-  - [ ] Level Select Screen
+  - [X] Level Select Screen
   - [ ] End Screen
     - [ ] Level Won Screen??
     - [ ] Level Lost Screen??
-  - [ ] Grocery Store:
-    - [ ] Butcher Aisle
-    - [ ] Aisles
-    - [ ] Entrance
+  - [X] Grocery Store:
+    - [X] Butcher Aisle
+    - [X] Aisles
+    - [X] Entrance
 - [ ] Sprites:
   - [X] Level select sprites
   - [ ] Wind-Down buttons
@@ -38,6 +38,7 @@ Art:
     - [ ] an animation for each wind down.
     - [ ] the meltdown sprite
   - [ ] Collection task sprites
+    - [X] Grocery Store
 
 Sounds:
 - [ ] Music:
