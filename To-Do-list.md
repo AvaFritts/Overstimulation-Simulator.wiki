@@ -34,11 +34,20 @@ Art:
   - [ ] Wind-Down buttons
   - [ ] (Optional): Encounter reaction buttons
   - [ ] Player sprites
+    - [ ] Idle animation
+        - [ ] "Cheery"
+        - [ ] "nervous"
     - [ ] Walking animation
+        - [ ] "happy"
+        - [ ] "stressed"
     - [ ] an animation for each wind down.
-    - [ ] the meltdown sprite
+    - [ ] the meltdown sprites
+        - [ ] "looking around"
+        - [ ] "Anxious Idle"
+        - [ ] "Crying"
   - [ ] Collection task sprites
     - [X] Grocery Store
+    - [ ] Player's House
 
 Sounds:
 - [ ] Music:
