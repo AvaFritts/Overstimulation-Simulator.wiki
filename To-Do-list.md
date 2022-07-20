@@ -57,13 +57,13 @@ I need to learn what I want from the remaining levels before I add their assets 
 - [X] Make the encounter mechanic ("battles" where you have to successfully talk to people)
   - STORE encounter Sprites:
     - [ ] Player
-    - [ ] Cashier (Boss: 3 sprites?)
-    - [ ] Marco (Butcher)
-    - [ ] Polo (Alt Butcher)
-    - [ ] Jeremy (Friend #1)
-    - [ ] Marcus (Friend #2)
-    - [ ] Adam (Alt friend)
-    - [ ] Store stocker
+    - [X] Cashier (Boss: 3 sprites?)
+    - [X] Marco (Butcher)
+    - [X] Polo (Alt Butcher)
+    - [X] Jeremy (Friend #1)
+    - [X] Marcus (Friend #2)
+    - [X] Adam (Alt friend)
+    - [X] Store stocker
     
 ## The Tricky Stuff:
 - [X] Make the stimulants adjust their modifier based off how close the player is to the center. 
