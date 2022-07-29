@@ -9,7 +9,10 @@
 ## The Stimulation Gauge:
 - [X] Set up a pause Boolean so it doesn't fill up during cutscenes
 - [ ] Implement a cooldown feature for the different Wind-Down features
+- [ ] Figure out if the Hide function is worth the potential reworking of code.
 - [ ] Possibly put new requirements for when certain features can be used.
+    - [ ] The hide mechanic is only available in certain spots on the map.
+
 - [X] **BUG: The gauge doesn't reset to the base after talking to an NPC.**
     - Maybe put a bool or something there??
     - Worst case just Remove the stimulation sources from the NPCs entirely.
