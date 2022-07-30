@@ -38,15 +38,15 @@ Art:
   - [ ] (Optional): Encounter reaction buttons
   - [ ] Player sprites
     - [ ] Idle animation
-        - [ ] "Cheery"
+        - [X] "Cheery"
         - [ ] "nervous"
     - [ ] Walking animation
-        - [ ] "happy"
+        - [X] "happy"
         - [ ] "stressed"
     - [ ] an animation for each wind down.
     - [ ] the meltdown sprites
         - [ ] "looking around"
-        - [ ] "Anxious Idle"
+        - [X] "Anxious Idle"
         - [ ] "Crying"
   - [ ] Collection task sprites
     - [X] Grocery Store
@@ -65,7 +65,8 @@ I need to learn what I want from the remaining levels before I add their assets 
 
 ## The NPCs:
 - [ ] Implement their sprites
-- [ ] Have them walk around
+- [ ] Have them walk around (If I decide to)
+- 
 - [X] Make the encounter mechanic ("battles" where you have to successfully talk to people)
   - STORE encounter Sprites:
     - [ ] Player
