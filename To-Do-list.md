@@ -44,9 +44,17 @@ Art:
         - [X] "happy"
         - [ ] "stressed"
     - [ ] an animation for each wind down.
+        - [ ] Button 1
+        - [ ] Button 2
+        - [ ] Button 3
+        - [ ] Hiding: enter
+        - [ ] Hiding: stay
+        - [ ] Hiding: leave (good)
+        - [ ] Hiding: leave (bad)
     - [ ] the meltdown sprites
         - [ ] "looking around"
         - [X] "Anxious Idle"
+        - [ ] "falling"
         - [ ] "Crying"
   - [ ] Collection task sprites
     - [X] Grocery Store
