@@ -39,10 +39,10 @@ Art:
   - [ ] Player sprites
     - [ ] Idle animation
         - [X] "Cheery"
-        - [ ] "nervous"
+        - [X] "nervous"
     - [ ] Walking animation
         - [X] "happy"
-        - [ ] "stressed"
+        - [X] "stressed"
     - [ ] an animation for each wind down.
         - [ ] Button 1
         - [ ] Button 2
@@ -51,11 +51,11 @@ Art:
         - [ ] Hiding: stay
         - [ ] Hiding: leave (good)
         - [ ] Hiding: leave (bad)
-    - [ ] the meltdown sprites
-        - [ ] "looking around"
+    - [X] the meltdown sprites
+        - [X] "looking around"
         - [X] "Anxious Idle"
-        - [ ] "falling"
-        - [ ] "Crying"
+        - [X] "falling"
+        - [X] "Crying"
   - [ ] Collection task sprites
     - [X] Grocery Store
     - [ ] Player's House
@@ -64,6 +64,9 @@ Sounds:
 - [ ] Music:
   - [ ] Theme song??
   - [ ] A different track for each level
+  - [ ] Game Over Song
+  - [ ] Battle themes (for each level?)
+  - [ ] Victory song?? Idk
 - [ ] Sound effects:
   - [ ] Conversation sounds of different people.
 
@@ -74,7 +77,7 @@ I need to learn what I want from the remaining levels before I add their assets 
 ## The NPCs:
 - [ ] Implement their sprites
 - [ ] Have them walk around (If I decide to)
-- 
+- [ ] Dynamic NPCs? (non-interactable sprites that change depending on your gauge, location, and even run in-front of the screen sometimes)
 - [X] Make the encounter mechanic ("battles" where you have to successfully talk to people)
   - STORE encounter Sprites:
     - [ ] Player
