@@ -1,12 +1,12 @@
 # Contents:
-* [Collection Tasks](#Find-the-items:)
+* [Collection Tasks](#Find-the-items)
 * [People Tasks](#Interact-with-People)
   * The Butcher
   * The employee
   * The janitor
   * Your friend
 
-## Find the items:
+## Find the items
 
 - Cookies task
 - Make Ramen;
