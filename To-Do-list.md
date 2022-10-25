@@ -2,6 +2,7 @@
 * [The Stimulation Gauge](#The-Stimulation-Gauge:)
 * [The Art](#Art-and-Sounds:)
 * [The NPCs](#The-NPCs:)
+* [Known Issues](#Known-Issues:)
 * [Stuff I'm Struggling With](#The-Tricky-Stuff:)
 
 ***
@@ -89,6 +90,15 @@ I need to learn what I want from the remaining levels before I add their assets 
     - [X] Adam (Alt friend)
     - [X] Store stocker
     
+***
+
+## Known Issues:
+- [ ] Player can walk around while in the battle mode.
+- [ ] As Dev Mode is still on, player can speed up or slow down gauge with arrow keys
+- [ ] HOW THE HECK DO I MAKE THE MAIN MENU MUSIC WORK?!
+
+***
+
 ## The Tricky Stuff:
 - [X] Make the stimulants adjust their modifier based off how close the player is to the center. 
     - *Because of how the Modifier currently works, having two dynamic ones next to each other causes problems.*
