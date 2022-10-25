@@ -1,13 +1,13 @@
 # Contents
-* [The Stimulation Gauge](#The-Stimulation-Gauge:)
-* [The Art](#Art-and-Sounds:)
-* [The NPCs](#The-NPCs:)
-* [Known Issues](#Known-Issues:)
-* [Stuff I'm Struggling With](#The-Tricky-Stuff:)
+* [The Stimulation Gauge](#The-Stimulation-Gauge)
+* [The Art](#Art-and-Sounds)
+* [The NPCs](#The-NPCs)
+* [Known Issues](#Known-Issues)
+* [Stuff I'm Struggling With](#The-Tricky-Stuff)
 
 ***
 
-## The Stimulation Gauge:
+## The Stimulation Gauge
 - [X] Set up a pause Boolean so it doesn't fill up during cutscenes
 - [ ] Implement a cooldown feature for the different Wind-Down features
 - [ ] Figure out if the Hide function is worth the potential reworking of code.
@@ -20,7 +20,7 @@
 
 ***
 
-## Art and Sounds:
+## Art and Sounds
 Art:
 - [ ] Backgrounds:
   - [ ] Title Screen
@@ -75,7 +75,7 @@ I need to learn what I want from the remaining levels before I add their assets 
 
 ***
 
-## The NPCs:
+## The NPCs
 - [ ] Implement their sprites
 - [ ] Have them walk around (If I decide to)
 - [ ] Dynamic NPCs? (non-interactable sprites that change depending on your gauge, location, and even run in-front of the screen sometimes)
@@ -92,14 +92,14 @@ I need to learn what I want from the remaining levels before I add their assets 
     
 ***
 
-## Known Issues:
+## Known Issues
 - [ ] Player can walk around while in the battle mode.
 - [ ] As Dev Mode is still on, player can speed up or slow down gauge with arrow keys
 - [ ] HOW THE HECK DO I MAKE THE MAIN MENU MUSIC WORK?!
 
 ***
 
-## The Tricky Stuff:
+## The Tricky Stuff
 - [X] Make the stimulants adjust their modifier based off how close the player is to the center. 
     - *Because of how the Modifier currently works, having two dynamic ones next to each other causes problems.*
 - [ ] Add sounds to stimulants that dynamically work based off source. If I can get the modifier to work, sound should work, too.
