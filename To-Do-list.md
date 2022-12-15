@@ -23,8 +23,8 @@
 ## Art and Sounds
 Art:
 - [ ] Backgrounds:
-  - [ ] Title Screen
-  - [ ] Settings Screen
+  - [X] Title Screen
+  - [X] Settings Screen
   - [X] Level Select Screen
   - [ ] End Screen
     - [ ] Level Won Screen??
@@ -33,15 +33,20 @@ Art:
     - [X] Butcher Aisle
     - [X] Aisles
     - [X] Entrance
+  - [ ] Player's House:
+    - [X] Bedroom
+    - [X] Hallways
+    - [X] Kitchen
+    - [ ] Entrance
 - [ ] Sprites:
   - [X] Level select sprites
   - [ ] Wind-Down buttons
   - [ ] (Optional): Encounter reaction buttons
   - [ ] Player sprites
-    - [ ] Idle animation
+    - [X] Idle animation
         - [X] "Cheery"
         - [X] "nervous"
-    - [ ] Walking animation
+    - [X] Walking animation
         - [X] "happy"
         - [X] "stressed"
     - [ ] an animation for each wind down.
@@ -63,11 +68,11 @@ Art:
 
 Sounds:
 - [ ] Music:
-  - [ ] Theme song??
+  - [X] Theme song??
   - [ ] A different track for each level
-  - [ ] Game Over Song
+  - [X] Game Over Song
   - [ ] Battle themes (for each level?)
-  - [ ] Victory song?? Idk
+  - [X] Victory song?? Idk
 - [ ] Sound effects:
   - [ ] Conversation sounds of different people.
 
@@ -76,32 +81,36 @@ I need to learn what I want from the remaining levels before I add their assets 
 ***
 
 ## The NPCs
-- [ ] Implement their sprites
+- [X] Implement their sprites
 - [ ] Have them walk around (If I decide to)
 - [ ] Dynamic NPCs? (non-interactable sprites that change depending on your gauge, location, and even run in-front of the screen sometimes)
 - [X] Make the encounter mechanic ("battles" where you have to successfully talk to people)
   - STORE encounter Sprites:
-    - [ ] Player
-    - [X] Cashier (Boss: 3 sprites?)
+    - [X] Player
+    - [X] Cashier "Karen" (Boss: 3 sprites?)
     - [X] Marco (Butcher)
     - [X] Polo (Alt Butcher)
     - [X] Jeremy (Friend #1)
     - [X] Marcus (Friend #2)
     - [X] Adam (Alt friend)
     - [X] Store stocker
+  - HOME encounter Sprites:
+    - [ ] Player in Mirror (Boss: 4 Sprites)
+    - [ ] Moo-Moo (Dog)
+    - [ ] Mia (Alt pet: Cat)
     
 ***
 
 ## Known Issues
-- [ ] Player can walk around while in the battle mode.
+- [X] Player can walk around while in the battle mode.
 - [ ] As Dev Mode is still on, player can speed up or slow down gauge with arrow keys
-- [ ] HOW THE HECK DO I MAKE THE MAIN MENU MUSIC WORK?!
+- [X] HOW THE HECK DO I MAKE THE MAIN MENU MUSIC WORK?!
 
 ***
 
 ## The Tricky Stuff
 - [X] Make the stimulants adjust their modifier based off how close the player is to the center. 
     - *Because of how the Modifier currently works, having two dynamic ones next to each other causes problems.*
-- [ ] Add sounds to stimulants that dynamically work based off source. If I can get the modifier to work, sound should work, too.
+- [X] Add sounds to stimulants that dynamically work based off source. If I can get the modifier to work, sound should work, too.
 - [X] Add a randomizer for the different tasks in the level
 - [ ] Make it so that if someone spots you during an "unusual" wind down, the gauge rises instead of falls.
