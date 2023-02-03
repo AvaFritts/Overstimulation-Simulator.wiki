@@ -9,7 +9,7 @@
 
 ## The Stimulation Gauge
 - [X] Set up a pause Boolean so it doesn't fill up during cutscenes
-- [ ] Implement a cooldown feature for the different Wind-Down features
+- [X] Implement a cooldown feature for the different Wind-Down features
 - [ ] Figure out if the Hide function is worth the potential reworking of code.
 - [ ] Possibly put new requirements for when certain features can be used.
     - [ ] The hide mechanic is only available in certain spots on the map.
@@ -33,11 +33,11 @@ Art:
     - [X] Butcher Aisle
     - [X] Aisles
     - [X] Entrance
-  - [ ] Player's House:
+  - [X] Player's House:
     - [X] Bedroom
     - [X] Hallways
     - [X] Kitchen
-    - [ ] Entrance
+    - [X] Entrance
 - [ ] Sprites:
   - [X] Level select sprites
   - [ ] Wind-Down buttons
@@ -62,14 +62,14 @@ Art:
         - [X] "Anxious Idle"
         - [X] "falling"
         - [X] "Crying"
-  - [ ] Collection task sprites
+  - [X] Collection task sprites
     - [X] Grocery Store
-    - [ ] Player's House
+    - [X] Player's House
 
 Sounds:
 - [ ] Music:
   - [X] Theme song??
-  - [ ] A different track for each level
+  - [X] A different track for each level
   - [X] Game Over Song
   - [ ] Battle themes (for each level?)
   - [X] Victory song?? Idk
