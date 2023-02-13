@@ -23,6 +23,7 @@
 ## Art and Sounds
 Art:
 - [ ] Backgrounds:
+  - [ ] A Logo!
   - [X] Title Screen
   - [X] Settings Screen
   - [X] Level Select Screen
@@ -40,7 +41,8 @@ Art:
     - [X] Entrance
 - [ ] Sprites:
   - [X] Level select sprites
-  - [ ] Wind-Down buttons
+  - [X] Wind-Down buttons
+  - [ ] Stimulation Sprites for the particle Effects
   - [ ] (Optional): Encounter reaction buttons
   - [ ] Player sprites
     - [X] Idle animation
@@ -50,6 +52,7 @@ Art:
         - [X] "happy"
         - [X] "stressed"
     - [ ] an animation for each wind down.
+        - [X] The first half of the wind Downs
         - [ ] Button 1
         - [ ] Button 2
         - [ ] Button 3
@@ -84,6 +87,7 @@ I need to learn what I want from the remaining levels before I add their assets 
 - [X] Implement their sprites
 - [ ] Have them walk around (If I decide to)
 - [ ] Dynamic NPCs? (non-interactable sprites that change depending on your gauge, location, and even run in-front of the screen sometimes)
+- [X] Have boss Sprites change over the course of the battle.
 - [X] Make the encounter mechanic ("battles" where you have to successfully talk to people)
   - STORE encounter Sprites:
     - [X] Player
@@ -95,9 +99,9 @@ I need to learn what I want from the remaining levels before I add their assets 
     - [X] Adam (Alt friend)
     - [X] Store stocker
   - HOME encounter Sprites:
-    - [ ] Player in Mirror (Boss: 4 Sprites)
-    - [ ] Moo-Moo (Dog)
-    - [ ] Mia (Alt pet: Cat)
+    - [X] Player in Mirror (Boss: 4 Sprites)
+    - [X] Moo-Moo (Dog)
+    - [X] Mia (Alt pet: Cat)
     
 ***
 
@@ -105,6 +109,7 @@ I need to learn what I want from the remaining levels before I add their assets 
 - [X] Player can walk around while in the battle mode.
 - [ ] As Dev Mode is still on, player can speed up or slow down gauge with arrow keys
 - [X] HOW THE HECK DO I MAKE THE MAIN MENU MUSIC WORK?!
+- [ ] Sound effects still play when you're close to them or in a battle. Either lower their volume or change the reverb.
 
 ***
 
@@ -113,4 +118,5 @@ I need to learn what I want from the remaining levels before I add their assets 
     - *Because of how the Modifier currently works, having two dynamic ones next to each other causes problems.*
 - [X] Add sounds to stimulants that dynamically work based off source. If I can get the modifier to work, sound should work, too.
 - [X] Add a randomizer for the different tasks in the level
+- [ ] Change the volume/rendering of the NPCs depending on their state (See [Known Issues](#Known-Issues) above)
 - [ ] Make it so that if someone spots you during an "unusual" wind down, the gauge rises instead of falls.
