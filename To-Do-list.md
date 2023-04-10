@@ -23,13 +23,13 @@
 ## Art and Sounds
 Art:
 - [ ] Backgrounds:
-  - [ ] A Logo!
+  - [X] A Logo!
   - [X] Title Screen
   - [X] Settings Screen
   - [X] Level Select Screen
-  - [ ] End Screen
-    - [ ] Level Won Screen??
-    - [ ] Level Lost Screen??
+  - [X] End Screen
+    - [X] Level Won Screen??
+    - [X] Level Lost Screen??
   - [X] Grocery Store:
     - [X] Butcher Aisle
     - [X] Aisles
@@ -42,8 +42,8 @@ Art:
 - [ ] Sprites:
   - [X] Level select sprites
   - [X] Wind-Down buttons
-  - [ ] Stimulation Sprites for the particle Effects
-  - [ ] (Optional): Encounter reaction buttons
+  - [X] Stimulation Sprites for the particle Effects
+  - [X] (Optional): Encounter reaction buttons
   - [ ] Player sprites
     - [X] Idle animation
         - [X] "Cheery"
@@ -107,9 +107,13 @@ I need to learn what I want from the remaining levels before I add their assets 
 
 ## Known Issues
 - [X] Player can walk around while in the battle mode.
-- [ ] As Dev Mode is still on, player can speed up or slow down gauge with arrow keys
+- [X] As Dev Mode is still on, player can speed up or slow down gauge with arrow keys
 - [X] HOW THE HECK DO I MAKE THE MAIN MENU MUSIC WORK?!
-- [ ] Sound effects still play when you're close to them or in a battle. Either lower their volume or change the reverb.
+- [X] Sound effects still play when you're close to them or in a battle. Either lower their volume or change the reverb.
+- [ ] Pressing the wind-down before entering an encounter causes the gauge to rise during the encounter.
+    - [ ] Trouble leaving the following encounter.
+    - [ ] Crying sound effect plays during the "Game Won" screen.
+- [ ] DEBATE: The wind-down buttons don't pause whenever you are in an encounter.
 
 ***
 
@@ -118,5 +122,6 @@ I need to learn what I want from the remaining levels before I add their assets 
     - *Because of how the Modifier currently works, having two dynamic ones next to each other causes problems.*
 - [X] Add sounds to stimulants that dynamically work based off source. If I can get the modifier to work, sound should work, too.
 - [X] Add a randomizer for the different tasks in the level
-- [ ] Change the volume/rendering of the NPCs depending on their state (See [Known Issues](#Known-Issues) above)
+- [X] Change the volume/rendering of the NPCs depending on their state (See [Known Issues](#Known-Issues) above)
 - [ ] Make it so that if someone spots you during an "unusual" wind down, the gauge rises instead of falls.
+- [ ] Rework the code for the Encounter tasks so that I can add a feedback page after someone presses a button.
