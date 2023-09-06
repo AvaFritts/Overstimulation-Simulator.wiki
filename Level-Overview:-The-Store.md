@@ -1,20 +1,29 @@
 # Contents:
+* [Overview](#Overview)
 * [Collection Tasks](#Find-the-items)
 * [People Tasks](#Interact-with-People)
   * The Butcher
   * The employee
   * The janitor
   * Your friend
+  * The Cashier (**BOSS**)
+
+
+***
+
+## Overview
+The store is the first "real" level in the game. It is supposed to be harder than the tutorial, with only two randomized tasks to accomplish before the boss. While the concept art imagined the level as mostly pink with purple accents, the store itself is mostly blue-grey. The music is based off elevator tunes, with the sources of stimulation being the hums and whirs of the nearby electrical systems.
+
+The boss, named Karen in the concept art, is a friendly store cashier. She has three questions in her encounter.
 
 ## Find the items
 
-- Cookies task
-- Make Ramen
-- Find Ingredients for Burger
-- Try and find the cheese blocks
+- Cookies task. Number of items: 3
+- ~~Make Ramen~~ This task was scrapped.
+- Find Ingredients for Burger. Number of items: 3
+- Try and find the cheese blocks. Number of items: 5.
 
 ## Interact with People
-
 FOR ALL QUESTIONS:
 * Proper response: + 3.5 points
 * Incorrect responses: + 7 points
