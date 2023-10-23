@@ -24,9 +24,9 @@ FOR ALL QUESTIONS:
 * Incorrect responses: + ?? points
 
 ### Feed Your Pet
-The "normal" version of this encounter is a dog, designed after my late pup MooMoo. The best response is happy, while the worst response is frustrated.
+The "normal" version of this encounter is a dog, designed after my late pup MooMoo. The best response is happy, while the worst response is frustrated. "Your dog walks up, panting with that usual loving expression. It is a good reminder that he wants you to be happy. It is also a good reminder that you only have one shot to get this right."
 
-The "stressed" version of the encounter is a tabby cat.
+The "stressed" version of the encounter is a tabby cat. "Oh no! It seems like your overstimulated state has attracted your mischievous cat. Even if your panic makes it hard to act normally, you still only have one shot to get this right."
 
 ### Boss Fight: Emma.
 1. Emma appears to be smiling, describing all of the things that have been going on in her life. "Oh, I just feel so-"
