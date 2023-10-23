@@ -36,10 +36,10 @@ FOR ALL QUESTIONS:
    * Proper response: Distraught or Anxious.
 
 ### Ask Employee if your favorite candy is in stock.
-1. "FINISH"
+1. "William looks at his pricing machine, shaking slightly as he searches his stock for the next box of candy. Looks like one wrong move could scare him."
    * Proper response: Happy.
 
-2. "FINISH"
+2. "Why aren't they responding? You've tried to get their attention for what feels like hours now. To make matters worse, they are blocking the spot your candy should be in!"
    * Proper response: Furious.
 
 ### Ask someone WHERE THE FREAKING CHEESE BLOCK IS
