@@ -14,5 +14,5 @@ After the playtest and the first presentation of the game, I made a formal quest
 * Favorite part of the Game? Least Favorite Part? (Give the user room to explain)
 * Anything you would change?
 * Any other comments?
-# Test one
-**TBD**
+# Link to the form:
+[Click here](https://docs.google.com/forms/d/e/1FAIpQLSddVM1qRc49Lc-h9zwPg54yJUW7lQvtg1h5GM90D7m_EjFJ-w/viewform)
