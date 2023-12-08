@@ -14,3 +14,4 @@ I wanted to make a game that showed how I experience the world. The core gamepla
 ## [Overview: Emma's House](https://github.com/AvaFritts/Overstimulation-Simulator/wiki/Level-Overview:-Emma's-House)
 ## [Overview: StimMart](https://github.com/AvaFritts/Overstimulation-Simulator/wiki/Level-Overview:-The-Store)
 ## [Playtesting Document](https://github.com/AvaFritts/Overstimulation-Simulator/wiki/Playtesting-notes-and-Questionnaire)
+## [Gameplay Loop Document](https://github.com/AvaFritts/Overstimulation-Simulator/wiki/Gameplay-Loop-Graph)
