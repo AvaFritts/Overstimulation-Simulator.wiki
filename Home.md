@@ -10,6 +10,7 @@ I wanted to make a game that showed how I experience the world. The core gamepla
 # Concept Document Pages:
 ## [Overview, Features, and Software Requirements](https://github.com/AvaFritts/Overstimulation-Simulator/wiki/Overview,-Features,-and-Software-Requirements)
 ## [The Premise](https://github.com/AvaFritts/Overstimulation-Simulator/wiki/The-Premise)
+## [Game Pitch Deck](https://github.com/AvaFritts/Overstimulation-Simulator/wiki/Pitch-Deck)
 # Game Design Pages:
 ## [Overview: Emma's House](https://github.com/AvaFritts/Overstimulation-Simulator/wiki/Level-Overview:-Emma's-House)
 ## [Overview: StimMart](https://github.com/AvaFritts/Overstimulation-Simulator/wiki/Level-Overview:-The-Store)
