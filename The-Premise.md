@@ -8,3 +8,4 @@ Overstimulation Simulation takes place in Emma's hometown, with a secret level t
 ***
 
 ## Player's Role
+The player takes the role of Emma, a young autistic woman with a sensory processing disorder. She struggles to interpret noises and lights and can regulate her stimulation with the help of pressure.
