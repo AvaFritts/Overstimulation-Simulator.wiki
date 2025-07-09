@@ -52,9 +52,12 @@ The boss, named Karen in the concept art, is a friendly store cashier. She has t
 3. "Well, all the information is on our website. Do you want to become a member?" You decline and follow the instructions on the machine as it yells at you to insert and remove your card. As you start to head out, they say one last thing: "Thank you for shopping at Stimmart! Hope to see you again!"
    * Correct Response: Happy.
 ### Overstimulated Variation:
-1. WIP
-   * Correct Response:
-2. You turn around. A line now looms behind you 
+1. The swarms of beeps and conversations pry at what little sanity you have left, but you stand strong. Everything was going fine! Until... The card reader broke.
+   * Correct Response: Panic
+2. You turn around. A line now looms behind you, dominated by two ladies. They stare daggers into your soul.
+   * Correct Response: 
+3. "Ugh, seriously?!" The first lady storms off. But you can't rest yet. The second closes the gap between you. She has a monster of a child, tearing down the candy next to them and screaming about how they wanted some doll in the toy aisle. It feels like her attacks on her child are attacks on you. If you can make it just a little longer, they'll have you checked out and free. But all you can focus on is the tears welling up in your eyes.
+   * Correct response: Distraught.
 ***
 ## Scrapped Tasks
 - Random Encounter: Asking the people to move out the way.
