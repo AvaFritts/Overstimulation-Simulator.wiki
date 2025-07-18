@@ -19,7 +19,7 @@ The boss are your friends, wanting to catch up with you before you leave. In the
 ## Find the Items
 - Clean up the Cups! Number of items: 3
 - Find your shoes. Number of items: 3
-- PUT TASK HERE-
+- Photo-op! Number of items: 3
 
 ## Interact with People
 ### Return a lost phone to its owner- The Stranger.
@@ -34,7 +34,7 @@ The boss are your friends, wanting to catch up with you before you leave. In the
    * Proper response:
 2. 
    * Proper response:
-### TASK NAME- The DJ
+### Request a song- The DJ
 **Room found: Dance room**
 1. PERSON
    * Proper response:
@@ -49,16 +49,16 @@ The boss are your friends, wanting to catch up with you before you leave. In the
 
 ## Boss Fight: The Houseowner.
 **Room found: Entrance.**
-1. 
-   * Correct Response:
+1. As you start to leave, you hear a familiar voice call your name. **We name the two friends and talk about their smile.** "We wanted to see you before you head out!"
+   * Correct Response: Happy
 2. 
    * Correct Response:
 3. 
    * Correct Response:
 ### Overstimulated Variation:
-1. "Hey, Emma, are you okay?" Concern, but description is hysteric. Nerve rackingly happy.
+1. "Hey, Emma, are you okay?" **Concern, but description is hysteric. Nerve rackingly happy.**
    * Correct Response: Hysteric.
-2. "Woah! Hey! Emma...." The people helping are a bit anxious now, but Emma describes it with either horror or rage.
-   * Correct Response: Furious.
-3. The people helping manage to get her to calm down, leaving her nothing to do but cry as they get her to a quiet room.
+2. "Woah! Hey! Emma...." **The people helping are a bit anxious now, but Emma describes it with either horror or rage.**
+   * Correct Response: Furious? If not, then Panic.
+3. **The people helping manage to get her to calm down, leaving her nothing to do but cry as they get her to a quiet room.**
    * Correct response: Distraught.
